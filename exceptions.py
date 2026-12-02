@@ -2,7 +2,7 @@ class ExpenseTrackerError(Exception):
     """Base exception for all smart expense tracker errors"""
     pass
 
-class InvalidAmountErrorr(ExpenseTrackerError):
+class InvalidAmountError(ExpenseTrackerError):
     """Raised when an expense amount is negative, zero or not a number."""
     pass
 
