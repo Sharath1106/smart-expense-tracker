@@ -1,5 +1,5 @@
 from datetime import datetime
-from exceptions import ExpenseTrackerError
+from exceptions import InvalidAmountError, InvalidCategoryError
 
 
 class Expense:
@@ -27,7 +27,7 @@ class Expense:
     @amount.setter
     def amount(self,value):
         if float(value)<=0:
-            raise InvalidAmountErrorr("Amount must be greater than zero")
+            raise InvalidAmountError("Amount must be greater than zero")
         self.__amount= round(float(value),2)
 
     @property
